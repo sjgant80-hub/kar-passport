@@ -2,3 +2,4 @@ vendor/** -text
 fixtures/** -text
 tokens/** -text
 *.txt -text
+vendor/light/** -text
